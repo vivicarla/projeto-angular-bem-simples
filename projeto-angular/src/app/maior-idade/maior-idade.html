@@ -1,0 +1,8 @@
+<div class="container">
+<h1>Idade</h1>
+<input type="number" [(ngModel)]="idade" placeholder="Digite a idade"><br><br>
+<button (click)="calcularMaiorIdade()">Calcular</button>
+<div *ngIf="resultado">
+  <p>Idade:<strong>{{ resultado }}</strong></p>
+</div>
+</div>
